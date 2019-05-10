@@ -8,4 +8,5 @@
 7. TB6612FNG ![TB6612FNG](https://github.com/Alictronix/NanoRobot/blob/master/images/TB6612FNG.jpg)
 8. ams117 5v ![ams117](https://github.com/Alictronix/NanoRobot/blob/master/images/ams117%205v.jpg)
 9. ams117-5v switch ![ams117](https://github.com/Alictronix/NanoRobot/blob/master/images/ams117-5v.jpg)
-10 6AA-9v ![6AA](https://github.com/Alictronix/NanoRobot/blob/master/images/6AA-9V.jpg)
+10. 6AA-9v ![6AA](https://github.com/Alictronix/NanoRobot/blob/master/images/6AA-9V.jpg)
+11. 2x18650 ![2x18650](https://github.com/Alictronix/NanoRobot/blob/master/images/2x18650.jpg)
