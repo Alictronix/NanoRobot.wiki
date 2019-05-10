@@ -1,7 +1,7 @@
 ## Electronics
 1. Arduino Nano ![Arduino Nano](https://github.com/Alictronix/NanoRobot/blob/master/images/nano.jpg)
 2. BT HC06 ![HC06](https://github.com/Alictronix/NanoRobot/blob/master/images/hc06.jpg)
-3. MPU 6050 ![MPU](https://github.com/Alictronix/NanoRobot/blob/master/images/mpu_-_6050_gyro_sensor.png)
+3. MPU 6050 ![mpu6050](https://github.com/Alictronix/NanoRobot/blob/master/images/MPU_6050_gyro_sensor.png)
 4. HC-SR04 ![HC-sr04](https://github.com/Alictronix/NanoRobot/blob/master/images/HC-SR04.jpg)
 5. sg90 servo  ![SG90](https://github.com/Alictronix/NanoRobot/blob/master/images/sg90%20servo.jpg)
 6. l298n motor driver ![l298n](https://github.com/Alictronix/NanoRobot/blob/master/images/l298n.jpg)
