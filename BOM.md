@@ -1,12 +1,12 @@
-## Electronics
+## Nano Shield
 1. Arduino Nano ![Arduino Nano](https://github.com/Alictronix/NanoRobot/blob/master/images/nano.jpg)
 2. BT HC06 ![HC06](https://github.com/Alictronix/NanoRobot/blob/master/images/hc06.jpg)
 3. MPU 6050 ![mpu6050](https://github.com/Alictronix/NanoRobot/blob/master/images/MPU_6050_gyro_sensor.png)
 4. HC-SR04 ![HC-sr04](https://github.com/Alictronix/NanoRobot/blob/master/images/HC-SR04.jpg)
 5. sg90 servo ![SG90](https://github.com/Alictronix/NanoRobot/blob/master/images/sg90%20servo.jpg)
-6. l298n motor driver ![l298n](https://github.com/Alictronix/NanoRobot/blob/master/images/l298n.jpg)
-7. TB6612FNG ![TB6612FNG](https://github.com/Alictronix/NanoRobot/blob/master/images/TB6612FNG.jpg)
-8. ams117 5v ![ams117](https://github.com/Alictronix/NanoRobot/blob/master/images/ams117%205v.jpg)
-9. ams117-5v switch ![ams117](https://github.com/Alictronix/NanoRobot/blob/master/images/ams117-5v.jpg)
-10. 6AA-9v ![6AA](https://github.com/Alictronix/NanoRobot/blob/master/images/6AA-9V.jpg)
-11. 2x18650 ![2x18650](https://github.com/Alictronix/NanoRobot/blob/master/images/2x18650.jpg)
+6. DRV8833 ![drv8833](https://github.com/Alictronix/NanoRobot/blob/master/images/DC5VBoost.jpg)
+
+## 18650 Batter Charger
+1. 2x 18650 parallel ![18650](https://github.com/Alictronix/NanoRobot/blob/master/images/2x18650-parallel.jpg)
+2. 18650 charger ![charger](https://github.com/Alictronix/NanoRobot/blob/master/images/18650charger.jpg)
+3. 2A 5V boost ![5v](https://github.com/Alictronix/NanoRobot/blob/master/images/DC5VBoost.jpg)
