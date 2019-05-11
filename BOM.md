@@ -4,7 +4,7 @@
 3. MPU 6050 ![mpu6050](https://github.com/Alictronix/NanoRobot/blob/master/images/MPU_6050_gyro_sensor.png)
 4. HC-SR04 ![HC-sr04](https://github.com/Alictronix/NanoRobot/blob/master/images/HC-SR04.jpg)
 5. sg90 servo ![SG90](https://github.com/Alictronix/NanoRobot/blob/master/images/sg90%20servo.jpg)
-6. DRV8833 ![drv8833](https://github.com/Alictronix/NanoRobot/blob/master/images/DC5VBoost.jpg)
+6. DRV8833 ![drv8833](https://github.com/Alictronix/NanoRobot/blob/master/images/drv8833.jpg)
 
 ## 18650 Batter Charger
 1. 2x 18650 parallel ![18650](https://github.com/Alictronix/NanoRobot/blob/master/images/2x18650-parallel.jpg)
