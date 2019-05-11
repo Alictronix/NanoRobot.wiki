@@ -5,6 +5,7 @@
 4. HC-SR04 ![HC-sr04](https://github.com/Alictronix/NanoRobot/blob/master/images/HC-SR04.jpg)
 5. sg90 servo ![SG90](https://github.com/Alictronix/NanoRobot/blob/master/images/sg90%20servo.jpg)
 6. DRV8833 ![drv8833](https://github.com/Alictronix/NanoRobot/blob/master/images/drv8833.jpg)
+7. 0.91 OLED ![oled](https://github.com/Alictronix/NanoRobot/blob/master/images/0.91oled.jpg)
 
 ## 18650 Battery Charger
 1. 2x 18650 parallel ![18650](https://github.com/Alictronix/NanoRobot/blob/master/images/2x18650-parallel.jpg)
