@@ -4,3 +4,6 @@ Inspired by this self balancing robot
 
 ![Circuit](https://github.com/Alictronix/NanoRobot/blob/master/images/self-balancing%20circuit.jpg)
 
+## 18650 Charger
+![charger](https://github.com/Alictronix/NanoRobot/blob/master/images/charger-circuit.jpg)
+
