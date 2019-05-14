@@ -8,4 +8,4 @@ Inspired by this self balancing robot
 ![charger](https://github.com/Alictronix/NanoRobot/blob/master/images/charger-circuit2.jpg)
 
 ## Nano Shield
-![nano](https://github.com/Alictronix/NanoRobot/blob/master/images/nano-robot.png)
+![nano](https://github.com/Alictronix/NanoRobot/blob/master/images/nano-robot-shield.png)
